@@ -266,6 +266,7 @@
     var r = auto ? DEF_RATIO : p.w / p.h;
     var src = p.thumb || p.src;
     var album = p.album ? albumItems(projectOf(p.project)) : null;
+    if (album) p = Object.assign({}, p, { title: projectOf(p.project).title || p.title }); /* tên album = tên project */
     var label = album && album.length > 1 ? esc(p.category || '') + '  ·  ' + album.length + ' photos' : esc(p.category || '');
     return '<figure class="tile" style="--r:' + r + '" data-auto="' + (auto ? 1 : 0) + '"><button class="tile-btn" type="button" data-i="' + i + '" aria-label="' + (album && album.length > 1 ? 'Open album: ' : 'Open photo: ') + esc(p.title || '') + '">' +
       '<img src="' + esc(url(src)) + '" alt="' + esc(p.alt || p.title || '') + '" loading="lazy" decoding="async">' +
