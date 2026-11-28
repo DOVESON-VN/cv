@@ -626,5 +626,9 @@
   function ready() { setTimeout(finishLoader, Math.max(0, 900 - (Date.now() - started))); }
   if (doc.readyState === 'complete') ready(); else window.addEventListener('load', ready);
   setTimeout(finishLoader, 3500);
+  /* cài như app trên điện thoại: đăng ký service worker (chỉ chạy trên https hoặc localhost) */
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { /* bỏ qua */ }); });
+  }
   setTimeout(function () { html.classList.add('reveal-all'); }, 6000); /* failsafe */
 })();
