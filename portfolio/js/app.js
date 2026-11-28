@@ -265,9 +265,11 @@
     var auto = !(p.w && p.h);
     var r = auto ? DEF_RATIO : p.w / p.h;
     var src = p.thumb || p.src;
-    return '<figure class="tile" style="--r:' + r + '" data-auto="' + (auto ? 1 : 0) + '"><button class="tile-btn" type="button" data-i="' + i + '" aria-label="Open photo: ' + esc(p.title || '') + '">' +
+    var album = p.album ? albumItems(projectOf(p.project)) : null;
+    var label = album && album.length > 1 ? esc(p.category || '') + '  ·  ' + album.length + ' photos' : esc(p.category || '');
+    return '<figure class="tile" style="--r:' + r + '" data-auto="' + (auto ? 1 : 0) + '"><button class="tile-btn" type="button" data-i="' + i + '" aria-label="' + (album && album.length > 1 ? 'Open album: ' : 'Open photo: ') + esc(p.title || '') + '">' +
       '<img src="' + esc(url(src)) + '" alt="' + esc(p.alt || p.title || '') + '" loading="lazy" decoding="async">' +
-      '<span class="cap"><b>' + esc(p.title || '') + '</b><i>' + esc(p.category || '') + '</i></span></button></figure>';
+      '<span class="cap"><b>' + esc(p.title || '') + '</b><i>' + label + '</i></span></button></figure>';
   }
   function videoTile(v, i) {
     var r = RATIOS[v.orientation] || RATIOS.landscape;
@@ -292,6 +294,16 @@
 
   /* ---------- project link helper ---------- */
   function projectOf(ref) { return ref ? find(projects, ref) : null; }
+  /* album = ảnh bìa + toàn bộ gallery của project, dùng cho slide */
+  function albumItems(p) {
+    if (!p) return null;
+    var out = [];
+    if (p.cover) out.push({ src: p.cover, alt: p.title, caption: '' });
+    galleryItems(p).forEach(function (g) { if (g.src !== p.cover) out.push(g); });
+    return out.map(function (g) {
+      return { src: g.src, title: p.title, description: g.caption || '', alt: g.alt || g.caption || p.title, category: p.category, year: p.year, project: p.id };
+    });
+  }
   function setProjectLink(a, ref) {
     var p = projectOf(ref);
     if (!p) { a.hidden = true; return; }
@@ -583,7 +595,15 @@
   safe(renderContact, 'contact');
   safe(renderClients, 'clients');
   safe(function () {
-    mountGallery({ id: 'photo', items: photos, cats: D.photoCategories, tile: photoTile, open: openLightbox });
+    mountGallery({
+      id: 'photo', items: photos, cats: D.photoCategories, tile: photoTile,
+      open: function (list, i, from) {
+        var it = list[i];
+        var album = it.album ? albumItems(projectOf(it.project)) : null;
+        if (album && album.length > 1) openLightbox(album, 0, from); /* album slide */
+        else openLightbox(list, i, from);
+      }
+    });
   }, 'photo');
   safe(function () {
     mountGallery({

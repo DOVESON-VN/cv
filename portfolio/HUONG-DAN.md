@@ -52,6 +52,11 @@ Trong mỗi file `data/*.js` có chú thích tiếng Việt ở đầu file. Quy
 
 `category` phải trùng một tên trong `photoCategories` ở đầu file.
 
+### Album ảnh (bấm vào ảnh bìa để xem slide)
+Dự án 2 là ví dụ: ảnh bìa nằm trong `photo.js` với `album: true` và `project: "du-an-2"`. Khi khách bấm vào, website mở slide gồm ảnh bìa + toàn bộ ảnh trong `gallery` của project đó (`projects.js`), lướt bằng mũi tên, phím ←/→ hoặc vuốt trên điện thoại, có nút **View project** để xem trang chi tiết.
+**Thêm ảnh vào album:** upload ảnh vào `assets/photo/`, rồi thêm một dòng `{ src: "assets/photo/ten-anh.webp", alt: "mô tả ảnh" },` vào `gallery` của project trong `projects.js`.
+Mẹo giảm dung lượng: ảnh dùng làm bìa nên có thêm bản nhỏ (khoảng 720 px, ghi vào `thumb`) để lưới ảnh tải nhanh.
+
 ### Thêm video
 1. Đăng video lên YouTube, chọn **Không công khai (Unlisted)**.
 2. Mở `data/video.js`, copy một khối, dán link YouTube vào `url`.
