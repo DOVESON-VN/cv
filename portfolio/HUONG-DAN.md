@@ -119,6 +119,15 @@ Làm trên **github.com** (trình duyệt, hoặc app GitHub trên điện tho�
 3. Bật Pages như trên. Link sẽ là `https://TEN-GITHUB.github.io/doveson-portfolio/`.
 4. Sửa link trong `index.html` (mục 8).
 
+## 5b. Cài portfolio lên điện thoại như một app
+
+Portfolio là app cài được (PWA), tên **"Portfolio"**, icon chim bồ câu, **tách riêng** với app DOVESON khác của bạn.
+- **iPhone (Safari):** mở link website → nút **Chia sẻ** → **Thêm vào MH chính**.
+- **Android (Chrome):** mở link → menu ⋮ → **Cài đặt ứng dụng** (hoặc **Thêm vào màn hình chính**).
+
+Để hai app **không bị lẫn** (mở nhầm app này vào app kia), portfolio nên nằm ở **repo riêng** (`doveson-portfolio`) để có link riêng, ví dụ `https://TEN-GITHUB.github.io/doveson-portfolio/`. Khi hai app cùng nằm trong một repo, link của app này nằm bên trong phạm vi của app kia.
+Nếu đã cài bản cũ, hãy xóa icon cũ và cài lại từ link mới.
+
 ## 6. Giới hạn của phương án miễn phí
 
 - GitHub Pages: website tối đa khoảng **1 GB**, băng thông khoảng **100 GB/tháng**, khuyến nghị repo dưới vài GB. **Không phải kho lưu ảnh/video không giới hạn.**
