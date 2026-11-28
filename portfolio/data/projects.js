@@ -43,18 +43,20 @@ DOVESON.projects = [
     ]
   },
   {
-    id: "du-an-mau-02",
-    title: "Dự án mẫu 02",
-    client: "client-2",
-    category: "Architecture & Interior",
-    year: "2025",
-    description: "Mô tả mẫu cho dự án kiến trúc và nội thất.",
-    cover: "assets/photo/sample-03.svg",
+    id: "du-an-2",
+    title: "Dự án 2",
+    client: "",        /* điền tên khách hàng / id trong clients.js nếu có */
+    category: "Portrait",
+    year: "",          /* điền năm thực hiện, ví dụ "2025" */
+    description: "", /* viết vài câu giới thiệu dự án */
+    cover: "assets/photo/du-an-2-04.webp",
+    /* Album: ảnh bìa hiện đầu tiên, sau đó đến các ảnh dưới đây theo thứ tự.
+       Gửi thêm ảnh thì thêm một dòng vào đây (nhớ dấu phẩy). */
     gallery: [
-      "assets/photo/sample-03.svg",
-      "assets/photo/sample-08.svg",
-      "assets/photo/sample-09.svg",
-      "assets/photo/sample-11.svg"
+      { src: "assets/photo/du-an-2-01.webp", alt: "Chân dung cô gái áo dài xanh tựa vào chiếc ấm gốm lớn trước tủ trưng bày ấm trà cổ" },
+      { src: "assets/photo/du-an-2-02.webp", alt: "Cô gái áo dài xanh cầm hoa sen trắng, hình phản chiếu trong gương gỗ, chim bồ câu trên tường gạch" },
+      { src: "assets/photo/du-an-2-03.webp", alt: "Cô gái cắm hoa sen trắng vào bình gốm bên chiếc bàn gỗ, dê và chim bồ câu trong khung cảnh tối" },
+      { src: "assets/photo/du-an-2-05.webp", alt: "Cận cảnh nghiêng gương mặt cô gái áo dài xanh, cánh hoa sen xanh phía trước" }
     ]
   },
   {
