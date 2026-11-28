@@ -56,7 +56,10 @@ DOVESON.projects = [
       { src: "assets/photo/du-an-2-01.webp", alt: "Chân dung cô gái áo dài xanh tựa vào chiếc ấm gốm lớn trước tủ trưng bày ấm trà cổ" },
       { src: "assets/photo/du-an-2-02.webp", alt: "Cô gái áo dài xanh cầm hoa sen trắng, hình phản chiếu trong gương gỗ, chim bồ câu trên tường gạch" },
       { src: "assets/photo/du-an-2-03.webp", alt: "Cô gái cắm hoa sen trắng vào bình gốm bên chiếc bàn gỗ, dê và chim bồ câu trong khung cảnh tối" },
-      { src: "assets/photo/du-an-2-05.webp", alt: "Cận cảnh nghiêng gương mặt cô gái áo dài xanh, cánh hoa sen xanh phía trước" }
+      { src: "assets/photo/du-an-2-05.webp", alt: "Cận cảnh nghiêng gương mặt cô gái áo dài xanh, cánh hoa sen xanh phía trước" },
+      { src: "assets/photo/du-an-2-06.webp", alt: "Cô gái áo dài xanh nhấp trà, ánh nắng xuyên qua cửa sổ, bình hoa sen khô bên cạnh" },
+      { src: "assets/photo/du-an-2-07.webp", alt: "Cô gái áo dài xanh đứng bên khung cửa sổ trong căn phòng gỗ tối, nhìn ra núi rừng" },
+      { src: "assets/photo/du-an-2-08.webp", alt: "Cận cảnh gương mặt cô gái nghiêng đầu bên hoa sen trắng" }
     ]
   },
   {

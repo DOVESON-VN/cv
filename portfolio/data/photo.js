@@ -42,7 +42,7 @@ DOVESON.photos = [
   { src: "assets/photo/du-an-2-04.webp", thumb: "assets/photo/du-an-2-04-t.webp", w: 1600, h: 2000, title: "Dự án 2", category: "Portrait", description: "", alt: "Chân dung cô gái áo dài xanh rót trà bên khung cửa gỗ, ánh nắng chiếu qua", project: "du-an-2", album: true },
 
   { src: "assets/photo/sample-01.svg", title: "Ảnh mẫu 01", category: "Food & Beverage", description: "Mô tả ngắn về ảnh.", alt: "Ảnh mẫu", project: "du-an-mau-01" },
-  { src: "assets/photo/sample-02.svg", title: "Áo Dài", category: "Portrait", description: "", alt: "Áo dài" },
+  { src: "assets/photo/sample-02.svg", title: "Ảnh mẫu 02", category: "Portrait", description: "", alt: "Ảnh mẫu" },
   { src: "assets/photo/sample-04.svg", title: "Ảnh mẫu 04", category: "Lifestyle", description: "", alt: "Ảnh mẫu" },
   { src: "assets/photo/sample-05.svg", title: "Ảnh mẫu 05", category: "Commercial", description: "", alt: "Ảnh mẫu" },
   { src: "assets/photo/sample-06.svg", title: "Ảnh mẫu 06", category: "Food & Beverage", description: "", alt: "Ảnh mẫu", project: "du-an-mau-01" },
