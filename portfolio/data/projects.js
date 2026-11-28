@@ -44,7 +44,7 @@ DOVESON.projects = [
   },
   {
     id: "du-an-2",
-    title: "Dự án 2",
+    title: "Áo Dài",
     client: "",        /* điền tên khách hàng / id trong clients.js nếu có */
     category: "Portrait",
     year: "",          /* điền năm thực hiện, ví dụ "2025" */
