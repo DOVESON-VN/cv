@@ -94,7 +94,13 @@
   function bindProfile() {
     var b = P.brand || {};
     var name = b.logoText || 'DOVESON';
-    $$('[data-brand]').forEach(function (n) { n.textContent = name; });
+    var logo = b.logoImage;
+    $$('[data-brand]').forEach(function (n) {
+      if (logo) {
+        n.innerHTML = '<img src="' + esc(url(logo)) + '" alt="' + esc(name) + '" width="1998" height="375">';
+        $('img', n).addEventListener('error', function () { warn('Không tìm thấy logo:', logo); n.textContent = name; });
+      } else n.textContent = name;
+    });
     if (b.subtitle) { $('#hero-sub').textContent = b.subtitle; $('#menu-sub').textContent = b.subtitle; }
     if (P.intro) $('#hero-intro').textContent = P.intro;
 

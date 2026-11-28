@@ -11,6 +11,9 @@ DOVESON.profile = {
 
   /* --- Tên thương hiệu (logo dạng chữ) --- */
   brand: {
+    /* Logo dạng ảnh (PNG/WebP nền trong suốt, chữ màu trắng). Thay file này là đổi logo toàn site.
+       Để "" nếu muốn dùng chữ thường (logoText bên dưới). */
+    logoImage: "assets/logo/doveson-logo.webp",
     logoText: "DOVESON",
     subtitle: "PHOTOGRAPHY & VIDEOGRAPHY"
   },
