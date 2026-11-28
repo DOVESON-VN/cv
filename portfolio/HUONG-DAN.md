@@ -74,6 +74,9 @@ Video **không tự phát** khi mở trang và chỉ tải khi khách bấm Play
 
 Chưa có logo thì để `logo: ""`, web hiện ô chỗ trống ghi tên. **Xóa các ô "Tên thương hiệu 1…5" khi bạn đã có khách thật.**
 
+### Đổi logo
+Logo hiện tại là `assets/logo/doveson-logo.webp` (chữ trắng, nền trong suốt) và được dùng ở màn hình loading, header, đầu trang và footer. Muốn đổi logo: upload file mới (PNG/WebP nền trong suốt, chữ màu trắng) vào `assets/logo/`, rồi sửa dòng `logoImage` trong `data/profile.js`. Ảnh favicon và ảnh chia sẻ (`assets/favicon-*.png`, `assets/og.jpg`) được tạo từ logo này; nếu đổi logo thì nên thay luôn các file đó.
+
 ### Sửa thông tin liên hệ
 Mở `data/profile.js`, điền `email`, `phone`, `zalo`, `instagram`, `facebook` trong khối `contact`.
 Mục nào để `""` sẽ tự ẩn. Hiện tại tất cả đang để trống, nên mục Contact đang ghi "Contact details are coming soon".
@@ -139,7 +142,7 @@ Mẹo kiểm tra: mở website, bật Console của trình duyệt (F12). Websit
 ## 8. Chỉnh SEO & ảnh xem trước khi chia sẻ link
 
 Facebook/Zalo chỉ đọc các thẻ ở đầu `index.html`, không đọc `profile.js`. Khi đã có link thật, mở `portfolio/index.html` và sửa các dòng nằm dưới chú thích **SEO & SHARE PREVIEW**: `canonical`, `og:url`, `og:image`, `title`, `description`. Ảnh xem trước là `assets/og.jpg` (1200×630 px, thay bằng ảnh đẹp của bạn).
-Favicon là `favicon.svg` (chữ D).
+Favicon là hình chim bồ câu trong logo (`assets/favicon-32.png`, `assets/favicon-192.png`).
 
 ## 9. Tính năng bổ sung (tùy chọn, chưa triển khai)
 
