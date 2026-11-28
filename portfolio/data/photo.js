@@ -35,7 +35,7 @@ DOVESON.photoCategories = [
 /* Các ảnh dưới đây là ẢNH MẪU. Hãy thay bằng ảnh thật của bạn. */
 DOVESON.photos = [
   { src: "assets/photo/sample-01.svg", title: "Ảnh mẫu 01", category: "Food & Beverage", description: "Mô tả ngắn về ảnh.", alt: "Ảnh mẫu", project: "du-an-mau-01" },
-  { src: "assets/photo/sample-02.svg", title: "Ảnh mẫu 02", category: "Portrait", description: "", alt: "Ảnh mẫu" },
+  { src: "assets/photo/sample-01.jpg", title: "Ảnh mẫu 02", category: "Portrait", description: "", alt: "Ảnh mẫu" },
   { src: "assets/photo/sample-03.svg", title: "Ảnh mẫu 03", category: "Architecture & Interior", description: "", alt: "Ảnh mẫu", project: "du-an-mau-02" },
   { src: "assets/photo/sample-04.svg", title: "Ảnh mẫu 04", category: "Lifestyle", description: "", alt: "Ảnh mẫu" },
   { src: "assets/photo/sample-05.svg", title: "Ảnh mẫu 05", category: "Commercial", description: "", alt: "Ảnh mẫu" },
